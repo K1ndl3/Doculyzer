@@ -1,0 +1,17 @@
+.PDFInput-container {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+}
+
+.file-system-selector{
+    color: white;
+    cursor: pointer;
+}
+
+.file-system-selector:active {
+    transform: scale(.95);
+}
+
+
